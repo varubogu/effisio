@@ -6,9 +6,6 @@ const nextConfig = {
   // 本番環境でソースマップを生成
   productionBrowserSourceMaps: false,
 
-  // SWCミニファイを使用
-  swcMinify: true,
-
   // 出力形式（standalone: Dockerに最適）
   output: 'standalone',
 
@@ -67,12 +64,6 @@ const nextConfig = {
     ];
   },
 
-  // Webpack設定のカスタマイズ
-  webpack: (config, { isServer }) => {
-    // カスタムWebpack設定をここに追加
-    return config;
-  },
-
   // 実験的機能
   experimental: {
     // 必要に応じて有効化
@@ -83,12 +74,6 @@ const nextConfig = {
   typescript: {
     // 本番ビルド時に型エラーを無視しない
     ignoreBuildErrors: false,
-  },
-
-  // ESLint設定
-  eslint: {
-    // 本番ビルド時にESLintエラーを無視しない
-    ignoreDuringBuilds: false,
   },
 
   // パワードバイヘッダーを削除（セキュリティ向上）
