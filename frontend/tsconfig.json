@@ -4,7 +4,8 @@
     "target": "ES2020",
     "lib": ["dom", "dom.iterable", "esnext"],
     "module": "esnext",
-    "jsx": "preserve",
+    // Next.js 16 は React の automatic runtime を使う
+    "jsx": "react-jsx",
 
     // モジュール解決
     "moduleResolution": "bundler",
@@ -60,7 +61,8 @@
     "next-env.d.ts",
     "**/*.ts",
     "**/*.tsx",
-    ".next/types/**/*.ts"
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules",
